@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebración Cumpleaños 21</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background elements -->
+    <div class="background-elements">
+        <div class="bg-shape bg-shape-1"></div>
+        <div class="bg-shape bg-shape-2"></div>
+        <div class="bg-shape bg-shape-3"></div>
+    </div>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="fas fa-birthday-cake me-2"></i>Cumpleaños 21
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio"><i class="fas fa-home me-1"></i>Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria"><i class="fas fa-images me-1"></i>Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mensajes"><i class="fas fa-heart me-1"></i>Mensajes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#memorias"><i class="fas fa-moon me-1"></i>Memorias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="logout()"><i class="fas fa-sign-out-alt me-1"></i>Salir</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1 class="display-2 fw-bold mb-4 fade-in">¡Feliz 21!</h1>
+            <div class="heart-animation">
+                <i class="fas fa-heart" style="font-size: 3rem; color: #fff;"></i>
+            </div>
+            <p class="lead mt-4 fs-3">Un amor que trasciende la distancia</p>
+            <p class="lead">Siempre pensando en ti, siempre amándote</p>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="counter">
+        <div class="container">
+            <div class="counter-number">21</div>
+            <div class="counter-text">Años de bendiciones, alegría y amor</div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Momentos</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="imagenes/Recuerdo 1.png" class="gallery-img" alt="Recuerdo 1">
+                        <div class="p-3">
+                            <h5>Imagen con AI</h5>
+                            <p class="text-muted">Nuestra primera imagen creada con inteligencia artificial</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="imagenes/Recuerdo 2.jpeg" class="gallery-img" alt="Recuerdo 2">
+                        <div class="p-3">
+                            <h5>Amor a Distancia</h5>
+                            <p class="text-muted">La distancia no puede apagar lo que sentimos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="imagenes/Recuerdo 3.jpeg" class="gallery-img" alt="Recuerdo 3">
+                        <div class="p-3">
+                            <h5>Mi Princesa</h5>
+                            <p class="text-muted">La persona más especial de mi vida</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="imagenes/Recuerdo 4.jpeg" class="gallery-img focus-bottom" alt="Recuerdo 4">
+                        <div class="p-3">
+                            <h5>Compromiso Virtual</h5>
+                            <p class="text-muted">Nuestro amor trascendiendo distancias, un compromiso más allá de lo físico</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="imagenes/Recuerdo 5.jpeg" class="gallery-img focus-top" alt="Recuerdo 5">
+                        <div class="p-3">
+                            <h5>Mi Amor Eternamente</h5>
+                            <p class="text-muted">Por siempre mía, aunque el mundo nos separe</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="imagenes/Recuerdo 6.jpeg" class="gallery-img focus-top" alt="Recuerdo 6">
+                        <div class="p-3">
+                            <h5>Feliz Cumpleaños</h5>
+                            <p class="text-muted">Celebrando tu día de nacimiento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Messages Section -->
+    <section id="mensajes" class="message-section section">
+        <div class="container">
+            <h2 class="section-title">Mi Corazón para Ti</h2>
+            <div class="message-card">
+                <h3 class="mb-4">Con el Amor más Grande</h3>
+                <p class="lead">Mi amor, en este día tan especial quiero recordarte lo mucho que significas para mí. Aunque la distancia nos separa físicamente, mi amor por ti trasciende cualquier obstáculo. Cada día que pasa pienso en ti, en nuestras conversaciones, en tus sonrisas, en lo mucho que me haces feliz solo con existir en mi vida.</p>
+                
+                <p class="lead">Sé que este momento es difícil para ambos, con la falta de comunicación y la distancia, pero quiero que sepas que aunque no estemos hablando activamente, nunca dejo de pensar en ti. Eres la persona más importante de mi vida, y no hay un solo día que no te extrañe intensamente.</p>
+                
+                <p class="lead">Feliz cumpleaños número 21, mi amor. Que este nuevo año de vida esté lleno de bendiciones, alegría, amor y todos los sueños que tu corazón pueda desear. Estaré siempre aquí, amándote y apoyándote, sin importar las circunstancias.</p>
+                
+                <div class="text-center mt-4">
+                    <i class="fas fa-heart" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="mt-2">Con todo mi amor, siempre tuyo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memorias" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestras Memorias</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="memory-item">
+                        <h4><i class="fas fa-star me-2"></i>Primeros Días</h4>
+                        <p>Recuerdo perfectamente cómo nos conocimos, fue como un rayo de sol en un día nublado. Desde el principio supe que eras alguien especial, diferente a todas las demás.</p>
+                    </div>
+                    
+                    <div class="memory-item">
+                        <h4><i class="fas fa-moon me-2"></i>Noche de Conversaciones</h4>
+                        <p>Aquellas noches en las que hablábamos por horas, compartiendo nuestros sueños, miedos, anécdotas. El tiempo volaba sin darnos cuenta, y siempre queríamos más.</p>
+                    </div>
+                    
+                    <div class="memory-item">
+                        <h4><i class="fas fa-phone me-2"></i>Amor a Distancia</h4>
+                        <p>Descubrir que el amor no conoce barreras, que aunque estemos separados por kilómetros, nuestros corazones laten al unísono.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="memory-item">
+                        <h4><i class="fas fa-heart me-2"></i>Momentos Inolvidables</h4>
+                        <p>Cada risa compartida, cada mirada, cada gesto, cada palabra de aliento en los momentos difíciles. Todo eso forma parte del tesoro de recuerdos que guardo en mi corazón.</p>
+                    </div>
+                    
+                    <div class="memory-item">
+                        <h4><i class="fas fa-clock me-2"></i>Esperando el Reencuentro</h4>
+                        <p>Contando los días para poder abrazarte de nuevo, para poder verte y decirte en persona lo mucho que te amo.</p>
+                    </div>
+                    
+                    <div class="memory-item">
+                        <h4><i class="fas fa-gift me-2"></i>Regalo de Vida</h4>
+                        <p>Tener un amor como el nuestro es un regalo del cielo. Eres mi luz, mi inspiración, mi razón para sonreír cada día.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="mb-0">
+                <i class="fas fa-heart"></i> Hecho con amor para la persona más especial <i class="fas fa-heart"></i>
+            </p>
+            <p class="mb-0 mt-2">Siempre pensando en ti, siempre amándote</p>
+            <p class="mb-0 mt-2">Feliz Cumpleaños número 21</p>
+        </div>
+    </footer>
+
+    <!-- Modal para ampliar imágenes -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Detalle de Imagen</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" class="img-fluid" alt="Imagen ampliada">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
